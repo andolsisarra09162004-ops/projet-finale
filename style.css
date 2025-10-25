@@ -1,0 +1,225 @@
+body {
+ 
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+header{
+    background-color: #333;       
+  color: white;                  
+  display: flex;                 
+  justify-content: space-between;
+  align-items: center;           
+  padding: 10px 20px;            
+  position: sticky;              
+  top: 0;                       
+  z-index: 1000;            
+}
+nav a {
+  color: white;               
+    text-decoration: none;       
+  margin: 0 10px;                
+  font-weight: bold;
+}
+nav a:hover {
+  color: #ffcc00;                
+}
+.catalogue{
+    text-align: center;
+}
+.catalogue.h2{margin-bottom: 30px;
+}
+.voitures{
+   display: flex;  
+  align-content: center;               
+  justify-content:center;       
+  flex-wrap: wrap;               
+  gap: 20px;            
+}
+
+.accueil{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+
+    
+
+}
+.accueil.img{
+    width: 200px;
+    height: 100px;
+}
+.item {
+  
+  
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  border-radius: 10px;
+    color :#1c3b6b;
+ 
+  background-color: #f4f4f4;
+  
+  width: 220px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.item .commende{
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    flex-direction: column;
+    gap:10px
+
+}
+.item img {
+  border-radius: 10px;
+   width: 100%;
+}
+
+.commende button {
+  
+
+
+
+   background-color: #333;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #ffcc00;
+  color: black;
+}
+
+
+.heart {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: gray;
+}
+
+.heart.liked {
+  color: red;
+}
+
+.delete {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+.Commander {
+background-color: #f8faff;
+border: 1px solid #d4e1f7;
+border-radius: 18px;
+padding: 35px 40px;
+box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+max-width: 480px;
+margin: 40px auto;
+font-family: "Poppins", sans-serif;
+color: #1a1a1a;
+}
+.Commander h3 {
+color: #123a7d;
+text-align: center;
+margin-top: 10px;
+margin-bottom: 25px;
+font-size: 1.3rem;
+letter-spacing: 0.5px;
+}
+.Commander h4 {
+color: #1c3b6b;
+margin-bottom: 10px;
+font-size: 1.1rem;
+}
+.Commander input[type="email"],
+.Commander textarea,
+.Commander select {
+width: 100%;
+padding: 10px 14px;
+margin-top: 5px;
+margin-bottom: 20px;
+border: 1px solid #c7d6f2;
+border-radius: 10px;
+font-size: 15px;
+background-color: #ffffff;
+transition: all 0.25s ease;
+}
+.Commander input:focus,
+.Commander textarea:focus,
+.Commander select:focus {
+outline: none;
+border-color: #2563eb;
+box-shadow: 0 0 6px rgba(37, 99, 235, 0.3);
+}
+.Commander textarea {
+resize: none;
+height: 90px;
+}
+.Commander label {
+font-size: 14px;
+color:#123a7d;
+cursor: pointer;
+display: inline-block;
+margin-right: 10px;
+}
+
+.Commander input[type="checkbox"] {
+transform: scale(1.1);
+accent-color: #2563eb; 
+margin-right: 6px;
+}
+.Commander button[type="submit"] {
+background-color: #2563eb;
+color: white;
+font-weight: 600;
+border: none;
+padding: 12px;
+border-radius: 12px;
+cursor: pointer;
+width: 100%;
+font-size: 16px;
+transition: background-color 0.25s ease, transform 0.15s ease;
+}
+
+.Commander button[type="submit"]:hover {
+background-color: #1e4ecf;
+transform: scale(1.03);
+}
+.Commander div {
+margin-bottom: 15px;
+}
+body.dark {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+body.dark .Commander {
+  background-color: #2a2a2a;
+  border-color: #444;
+}
+
+
+
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}
+
+@media (max-width: 768px) {
+  .produits-container {
+    flex-direction: column;      
+    align-items: center;
+  }
+}

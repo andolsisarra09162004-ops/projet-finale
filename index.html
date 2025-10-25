@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel ="stylesheet" href="style.css">
+    <title>AutoVente</title>
+</head>
+<body>
+    <header>
+        <h1>AutoVente</h1>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#catalogue">Catalogue</a>
+            <a href="Contact.html">Contacte</a>
+            <a href="inscription.html">inscription</a>
+        </nav>
+        <button id="toggle-theme">Mode sombre</button>
+
+    </header>
+    <main>
+        <div  id ="accueil" class ="accueil">
+            <h2><b>Choisir vos meilleurs Voitures </b></h2>
+            <p>Notre site vous aide à choisir les meilleures voitures par un simple click</p>
+            <img src="photo/v.jpg" alt ="voitures" width="600px"height="400px" >
+
+        </div>
+
+        <div  id ="catalogue" class="catalogue">
+            <h2>Découvrez notre catalogue exclusif de voitures à vendre</h2>
+            <div class ="voitures">
+                <div class="item">
+                    <img src ="photo/BMWX6.jpg"alt ="voiture ">
+                    <h2>BMW X6</h2>
+                    <p class="prix">120 Million dt </p>
+                    <div class ="commende">
+                        <button class="commender">Commender</button>
+                        <button class="heart">coeur❤️</button>
+                        <button class="delete">corbeille🗑️</button>
+
+                    </div>
+                </div>
+                <div class="item">
+                    <img src ="photo/AMG.jpg"alt ="voiture ">
+                    <h2>Mercedes AMG</h2>
+                    <p class="prix">100 Million dt </p>
+                    <div class ="commende">
+                        <button class="commender">Commender</button>
+                        <button class="heart">coeur❤️</button>
+                        <button class="delete">corbeille🗑️</button>
+
+                    </div>
+                </div>
+                <div class="item">
+                    <img src ="photo/range.jpg"alt ="voiture ">
+                    <h2>Range Rover</h2>
+                    <p class="prix">150 Million dt </p>
+                    <div class ="commende">
+                        <button class="commender">Commender</button>
+                        <button class="heart">coeur❤️</button>
+                        <button class="delete">corbeille🗑️</button>
+
+                    </div>
+                </div>
+            </div>
+        
+            <div class ="Commander">
+                <h3><b>Commandez la voiture de vos rêves en un seul clic</b></h3>
+                <form>
+                    <fieldset>
+                        <legend>Commandez</legend>
+                        <div>
+                            <label for="name">Name:</label>
+                            <input type="name" name="name"id="#" required>
+                        </div>
+                        <div>
+                            <label for="email">Email:</label>
+                            <input type="email" name="email"id="#" required>
+                        </div>
+                        <select>
+                            <option value="Mercedes AMG G63">Mercedes AMG G63</option>
+                            <option value="BMW X6">BMW X6</option>
+                            <option value="range rover ">Range Rover</option>
+                            <option value="Toyota Yaris">Toyota Yaris</option>
+                            <option value="citroen ">Citroen c3</option>
+                            <option value="BMW">BMW série3</option>
+                        </select>
+                        <div>
+                            <h4><b>Description</b></h4>
+                            <textarea for ="description" id="#"></textarea>
+                        </div>
+                        <div>
+                            <label for="test">you accept our reles:</label>
+                            <input type ="checkbox" name="you accept our reles" id="#" required>
+                
+                        </div>
+                        <br><br>
+                        <h3><b>Votre voiture de rêve vous attend, cliquez ici pour la commander</b></h3>
+                        <button type="submit">Commander</button>
+                    </fieldset>
+                </form>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 AutoVente - Tous droits réservés</p>
+        <p>Suivez-nous sur <a href="https://www.facebook.com" target="_blank">Facebook</a> | 
+        <a href="https://www.instagram.com" target="_blank">Instagram</a></p>
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
